@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Hotel Booking System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Hotel Booking System</h1>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="/rooms">Rooms</a>
+            <a href="/book">Book Room</a>
+            <a href="/availability">Availability</a>
+            <a href="/cancel">Cancel Booking</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Welcome to Our Hotel</h2>
+
+        <p>
+            Book your stay quickly and easily.
+            Check room availability and manage bookings online.
+        </p>
+
+        <a href="/book" class="btn">Book Now</a>
+    </section>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+
+</html>
